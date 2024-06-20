@@ -12,3 +12,8 @@ BunyaPineTree’s ModelReplacementAPI
 
 Inquires and Questions:  
 <https://forms.gle/TqcDmfgDPsuDafiy9>
+
+# Tutorials!
+
+## Basic Model Replacement Help
+* [Unity Tutorial](https://github.com/ScottyFox/UCustomPrefabsEditor/wiki/Unity-Tutorial)
